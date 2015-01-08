@@ -1,1 +1,0 @@
-The scripts here are for various things
